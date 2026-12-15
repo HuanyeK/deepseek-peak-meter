@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-peak-meter
+      name: '@local/deepseek-peak-meter'

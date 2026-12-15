@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek periods and per-second usage",
+    "description": "Shows DeepSeek peak or normal periods in Beijing time, a countdown to the next switch, and the current session's latest one-second settled token rate below the composer, with an estimated cost rate when the model and period are known. Click for today's 24-hour periods, a recent 60-second usage trend, current model rates, and holiday data status. Reads session token usage and model selection locally and fetches public Chinese holiday dates through the Host; it sends no conversation content or credentials. Usage reflects provider settlements, not live per-token generation speed. Rates are estimated; if holiday data is unavailable, periods fall back to Monday–Friday and costs are hidden."
+  }
+}
